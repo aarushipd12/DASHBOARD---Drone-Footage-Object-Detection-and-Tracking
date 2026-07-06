@@ -109,4 +109,4 @@ The app will open locally at `http://localhost:8501`.
 
 ## Acknowledgements
 
-Built on the [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) and [YOLO-World](https://github.com/AILab-CVC/YOLO-World) models, [SAHI](https://github.com/obss/sahi) for sliced inference, and [Deep SORT](https://github.com/levan92/deep_sort_realtime) for tracking.
+Built on the [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) and [YOLO-World](https://github.com/AILab-CVC/YOLO-World) models, [SAHI](https://github.com/obss/sahi) for sliced inference, and [Deep SORT](https://github.com/levan92/deep_sort_realtime) for tracking. Built in colaboration with @shriyaps18 as part of IITI Summer Of Code 2025.
