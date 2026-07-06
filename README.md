@@ -4,7 +4,8 @@ A Streamlit-based web application for real-time object detection and multi-objec
 
 This dashboard is the deployment layer for the [core detection pipeline](https://github.com/aarushipd12/YOLO-based-Object-Detection-and-Tracking), turning a trained model into an interactive tool for image and video inference.
 
-**🔗 Live demo:** [add your deployed Streamlit Cloud link here]
+**🔗 Live demo:** [(https://dashboard---drone-footage-object-detection-and-tracking-zv6wiv.streamlit.app/)]
+
 **🔗 Model training repo:** [YOLO-based-Object-Detection-and-Tracking](https://github.com/aarushipd12/YOLO-based-Object-Detection-and-Tracking)
 
 ---
